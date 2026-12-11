@@ -28,7 +28,3 @@ Python, pandas, SQLite, LangChain, Groq (Qwen model)
 - How well it understands vague questions (for example, "sells best" can mean quantity or revenue)
 - Where the LLM needs a human check, such as math and charts
 
-## How to run
-1. `pip install langchain-groq langchain-community langchain-experimental pandas`
-2. Get a free API key at console.groq.com
-3. Run the notebook from top to bottom and paste your key when asked (it is never saved in the notebook)
